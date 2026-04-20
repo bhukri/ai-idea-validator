@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Read(//c/Users/bhuva/.claude/projects/C--Users-bhuva-ai-idea-validator/memory/**)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 30604)"
+    ]
+  }
+}
